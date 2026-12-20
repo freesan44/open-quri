@@ -9,7 +9,7 @@ from quri_chat_core.infrastructure.config import OpenAICredentials, build_openai
 DEFAULT_USAGE_LIMITS = UsageLimits(
     request_limit=10,
     # 検索 tool 最大5回 + 回答根拠申告 tool 1回を許可する。
-    tool_calls_limit=6,
+    tool_calls_limit=9,
 )
 
 
